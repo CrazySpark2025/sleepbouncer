@@ -5,7 +5,7 @@
 **Repository:** https://github.com/CrazySpark2025/sleepbouncer
 
 ## 1. Zero-Server Architecture
-SleepBouncer operates without external tracking servers. Your sleep schedule, Life Battery scores, unlock history, and preferences are stored locally on your device.
+SleepBouncer operates without external tracking servers. Your sleep schedule, Life Battery scores, Lock Screen Live Activities, optional iOS Shortcuts app-guard states, unlock history, and preferences are stored strictly on your device.
 
 ## 2. Apple HealthKit Data
 With your explicit permission, SleepBouncer reads Sleep Analysis and Heart Rate Variability (HRV) samples from Apple Health solely on-device to calculate your Life Battery and burnout trends. We never sell, share, or upload HealthKit data to third parties, data brokers, or advertising networks.
